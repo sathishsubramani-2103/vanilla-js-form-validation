@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Form Validation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- FORM SECTION -->
+    <div class="form-section">
+      <h2>Add User</h2>
+
+      <div class="form-group">
+        <label>First Name</label>
+        <input type="text" id="firstName" />
+        <small class="error" id="firstNameError"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Last Name</label>
+        <input type="text" id="lastName" />
+        <small class="error" id="lastNameError"></small>
+      </div>
+
+      <!-- Duplicate User Error -->
+      <p class="duplicate-error" id="duplicateError"></p>
+
+      <button id="submitBtn">Submit</button>
+    </div>
+
+    <!-- USER LIST -->
+    <div class="list-section">
+      <h2>User List</h2>
+      <ul id="userList"></ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
